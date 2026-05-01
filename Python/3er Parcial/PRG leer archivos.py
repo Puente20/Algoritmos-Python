@@ -1,0 +1,11 @@
+varchisocio=open('socios.txt','r')
+vregistro=varchisocio.readline().rstrip()
+while vregistro!='':
+    vector=vregistro.split(';')
+    print(vector[0])
+    print(vector[1])
+    print(vector[2])
+    print(vector[3])
+    print(vector[4])
+    vregistro=varchisocio.readline().rstrip()
+varchisocio.close()

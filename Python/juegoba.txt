@@ -1,0 +1,8 @@
+De la fuente Verónica;45678901;Escobar;Basquet;40;M
+Benitez Agustina;43212234;Pilar;Basquet;23;M
+Gonzalez Delfina;45678903;Baradero;Basquet;32;M
+Puente Tomas;46102391;Campana;Futbol;19;H
+Puente Javier;46102392;Campana;Futbol;30;H
+Balzano Maria;45234542;Zarate;Futbol;30;M
+Perman Sofia;47102391;Zarate;Voley;19;M
+Rios Federico;23456781;Campana;Voley;23;H

@@ -1,0 +1,5 @@
+Campana;1500;1000
+Zarate;2000;2500
+Escobar;3000;1200
+Pilar;5000;3500
+Baradero;3000;4500
